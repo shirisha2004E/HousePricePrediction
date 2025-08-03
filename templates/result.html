@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 36px;
+            color: #27ae60;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .details {
+            text-align: left;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .detail-label {
+            color: #7f8c8d;
+        }
+        .detail-value {
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        .btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+            text-decoration: none;
+            display: block;
+            box-sizing: border-box;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Predicted House Price</h1>
+        <div class="price">${{ price }}</div>
+        
+        <div class="details">
+            <div class="detail-row">
+                <span class="detail-label">Area:</span>
+                <span class="detail-value">{{ area }} sq ft</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Bedrooms:</span>
+                <span class="detail-value">{{ bedrooms }}</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Bathrooms:</span>
+                <span class="detail-value">{{ bathrooms }}</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Stories:</span>
+                <span class="detail-value">{{ stories }}</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Parking:</span>
+                <span class="detail-value">{{ parking }}</span>
+            </div>
+        </div>
+        
+        <a href="/predict" class="btn">Make Another Prediction</a>
+    </div>
+</body>
+</html>
